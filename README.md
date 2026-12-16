@@ -33,19 +33,7 @@ headcount, manages the menu and tracks food waste.
 
 `Users`, `Menus`, `MealOptions`, `WasteLogs`
 
-## How to Run
 
-**Backend**
-1. Open the solution in Visual Studio
-2. Set the JWT key in User Secrets: `{ "Jwt:Key": "your-32+-character-secret" }`
-3. Update the connection string in `appsettings.json` if needed
-4. Run `Update-Database` in Package Manager Console
-
-
-**Frontend**
-```bash
-cd meal-ui
-npm install
 npm run dev
 ```
 
