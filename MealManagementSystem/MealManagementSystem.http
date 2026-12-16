@@ -1,0 +1,6 @@
+@MealManagementSystem_HostAddress = http://localhost:5048
+
+GET {{MealManagementSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
