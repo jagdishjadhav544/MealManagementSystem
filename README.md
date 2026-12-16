@@ -40,7 +40,7 @@ headcount, manages the menu and tracks food waste.
 2. Set the JWT key in User Secrets: `{ "Jwt:Key": "your-32+-character-secret" }`
 3. Update the connection string in `appsettings.json` if needed
 4. Run `Update-Database` in Package Manager Console
-5. Press F5 (API runs on https://localhost:7053)
+
 
 **Frontend**
 ```bash
@@ -48,5 +48,5 @@ cd meal-ui
 npm install
 npm run dev
 ```
-Open http://localhost:5173
+
 
